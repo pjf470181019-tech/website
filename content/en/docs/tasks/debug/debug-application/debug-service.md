@@ -509,7 +509,8 @@ will have to investigate whatever implementation of Services you are using.
 ### Is kube-proxy running?
 
 Confirm that `kube-proxy` is running on your Nodes.  Running directly on a
-Node, you should get something like the below:
+Node, you should get something like the below. If you use a local cluster tool,
+refer to its documentation for how to access the Node:
 
 ```shell
 ps auxw | grep kube-proxy
